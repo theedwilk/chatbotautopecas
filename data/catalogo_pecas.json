@@ -1,0 +1,13 @@
+[
+  {
+    "sku": "PF-ABC-123",
+    "nome": "Pastilha de Freio Dianteira",
+    "categoria": "freios",
+    "aplicacao": [
+      { "marca": "Fiat", "modelo": "Palio", "ano_inicio": 2011, "ano_fim": 2013, "motor": "1.0" }
+    ],
+    "garantia": "90 dias",
+    "troca_devolucao": "até 7 dias sem uso",
+    "observacoes": "Recomenda-se instalação por profissional."
+  }
+]

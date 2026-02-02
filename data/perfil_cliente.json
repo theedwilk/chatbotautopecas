@@ -1,0 +1,15 @@
+{
+  "nome": "João Silva",
+  "id_cliente": "C123",
+  "email": "jo***@gmail.com",
+  "telefone": "(92) 9****-1234",
+  "canal_preferido": "whatsapp",
+  "perfil_atendimento": "objetivo",
+  "veiculos": [
+    { "marca": "Fiat", "modelo": "Palio", "ano": 2012, "motor": "1.0" }
+  ],
+  "preferencias": {
+    "quer_falar_com_humano_rapido": false,
+    "aceita_ofertas": false
+  }
+}
